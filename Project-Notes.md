@@ -1,0 +1,1 @@
+These are rough notes about use cases, feature, and behaviors that we're planning on writing this software to do.
