@@ -3,6 +3,7 @@ These are rough notes about use cases, feature, and behaviors that we're plannin
 ## Features
 
 ### Main screen
+    
     * campaign selector (default option new)
     * campaign label
     * start/end button (when pressed with no map selected, pop error message)
